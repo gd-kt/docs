@@ -34,7 +34,7 @@ You can look at classes implementing `PropertyDefinition` in your IDE to look at
 
 Properties store 2 main information: their current value and their id. They act like an advanced pair object.
 
-**Most properties** can be instantiated like so:
+**Most properties** can be instantiated like so, given that `Property` is à built-in gd.kt property:
 
 ```kotlin
 Property(1.id, myValue)
@@ -74,7 +74,7 @@ One of the most common thing to do with properties is to get their **raw string*
 val rawStr = prop.asRawString()
 ```
 
-However geometry dash won't understand it if it's alone, this is where [objects](objects) come into place.
+However geometry dash won't understand as it is, this is where [objects](objects) come into place.
 
 ---
 
