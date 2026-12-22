@@ -37,12 +37,9 @@ All of these are going to be covered here.
   Optionally, a base value can be set with when creating it with the `item(itemID: UInt? = null, value: Int/Uint)` overload.
 - `timer(timerID: UInt)`: creates a `TimerGDValue` with the given timerID
 - `points()`: creates a `PointsGDValue`. It stores the number of points collected for this attempt.
-  The stored value always points to the same reference, `points() == points()`
 - `gameTime()`: creates a `GameTimeGDValue`. It stores the time of this current attempt, if a checkpoint has been used, this value isn't reset.
   It's stored in a 2 decimal number (ex: `2.76`)
-  The stored value always points to the same reference, `gameTime() == gameTime()`
 - `attempts()`: creates a `AttemptGDValue`. It stores the current attempt count of this session.
-  The stored value always points to the same reference, `attempts() == attempts()`
 
 Alternatively you can use these classes' constructor but there's no real reason to.
 
